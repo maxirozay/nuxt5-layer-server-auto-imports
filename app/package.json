@@ -7,7 +7,7 @@
     "start": "node .output/server/index.mjs"
   },
   "dependencies": {
-    "nuxt": "npm:nuxt-nightly@5.0.0-2611010234-c709ec8",
+    "nuxt": "https://pkg.pr.new/nuxt@36812",
     "repro-layer": "file:../layer",
     "vue": "^3.5.44",
     "vue-router": "^5.4.0"
